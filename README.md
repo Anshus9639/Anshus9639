@@ -1,90 +1,82 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=0077B5&center=true&vCenter=true&width=600&lines=Hi,+I'm+Anshu+Saini+👋;Final-Year+B.Tech+IT+Student;AI,+NLP+%26+Robotics+Explorer;Always+Eager+to+Learn+and+Build" alt="Typing SVG" />
+ <div align="center">
+
+# ANSHU SAINI
+
+**AI / ML · LLMs & RAG · Software Development**
+
+<a href="https://www.linkedin.com/in/anshu-saini-4089a0292">
+  <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:ash911672@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/Anshus9639">
+  <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://anshu.buzz">
+  <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+
 </div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/anshu-saini-4089a0292"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ash911672@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/Anshus9639"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## About
 
-## 🚀 About Me & My Curiosity
-I am a highly motivated final-year student diving deep into the intersections of **Artificial Intelligence, Computer Vision, and Robotics**. I am driven by technical curiosity—always eager to break down complex systems, explore new architectures, and build out my developer toolkit. 
+I'm an **Information Technology graduate specialising in AI & Robotics**, interested in building useful software at the intersection of artificial intelligence and product engineering.
 
-Whether I'm fine-tuning a transformer model, implementing autonomous navigation algorithms, or analyzing F1 race strategies, I love figuring out how things work under the hood.
+I work across **LLMs, retrieval-augmented generation (RAG), NLP, and full-stack development**. I enjoy taking an idea from a rough prototype to a working application, understanding the systems underneath, and making the result more reliable and useful. I also completed a **four-month Software Developer internship at Codolog**.
 
-- 🌱 **Currently Exploring:** Advanced NLP architectures (BERT, T5, BART), real-time computer vision, and robotics pathplanning (Bug 0/1/2).
-- 💡 **Interests Outside Code:** F1 Sim Racing, Global/Desi Hip-Hop music production, computational photography, and vintage horology.
-- ⚡ **Fun Fact:** I'm just as interested in optimizing a racing line on a track as I am optimizing a neural network.
+Currently exploring: agentic AI workflows, local LLM applications, better retrieval and evaluation, and practical ways to bring AI features into real products.
+
+## Selected work
+
+- **[RAG Document Q&A Bot](https://github.com/Anshus9639/rag-doc-qa-bot)** — A local-first document question-answering app. It retrieves relevant passages, answers from the indexed documents, cites its sources, and is designed to abstain when the documents do not support an answer.
+- **[Trading Algo](https://github.com/Anshus9639/TRADING-ALGO)** — A trading platform project exploring order workflows, AI-assisted intent validation, proposal handling, and safer transaction logic.
+- **[JobFit AI](https://github.com/Anshus9639/jobfit-ai)** — An AI-focused project exploring how candidate profiles can be compared with job requirements.
+- **[Personal portfolio](https://anshu.buzz)** — A home for my work, experiments, and projects.
+
+## Toolbox
+
+**Languages**  
+`Python` `Java` `SQL` `JavaScript` `TypeScript` `HTML` `CSS`
+
+**AI / ML**  
+`LLMs` `RAG` `NLP` `Hugging Face Transformers` `BERT` `T5` `BART` `Sentence Transformers` `scikit-learn` `Pandas`
+
+**Development**  
+`React` `Next.js` `Node.js` `FastAPI` `Flask` `REST APIs`
+
+**Tools & platforms**  
+`Git` `GitHub` `Docker` `Azure` `Google Colab` `Ollama`
 
 ---
 
-## 🛠️ My Technical Toolset
+## A little something in 3D
 
-### 💻 Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
-</p>
-
-### 🧠 AI, Machine Learning & Robotics
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" />
-</p>
-
-### ☁️ Cloud, Web & Architecture
-<p>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-</p>
+<div align="center">
+  <img src="./assets/symbiote-rotation.gif" alt="A glossy, dark symbiote-inspired 3D sculpture rotating against a black background" width="440" />
+  <p><em>Curiosity gets strange. That's usually where the interesting ideas begin.</em></p>
+</div>
 
 ---
 
-## 📂 Featured Projects
+## GitHub contributions
 
-### ⚖️ [Legal Document Analysis System](https://github.com/Anshus9639/legal-doc-analysis)
-**AI & NLP System | Python, Azure, HuggingFace**
-An AI-powered legal document backend designed to verify contracts, summarize clauses, and extract entities. Integrated **LegalBERT** and **PEGASUS/T5** for semantic similarity and deployed the workflow utilizing **Azure**.
+<div align="center">
+  <img src="https://ghchart.rshah.org/22c55e/Anshus9639" alt="Anshu's GitHub contribution calendar" width="100%" />
+</div>
 
-### 🚘 Real-Time Vehicle Detection
-**Computer Vision | YOLO, Google Colab, Roboflow**
-Developed and trained a custom detection pipeline utilizing **YOLO** to accurately track and classify **cars and trucks** in real-time, accounting for various environmental variables and utilizing custom-annotated datasets.
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anshus9639&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="Anshu's GitHub statistics" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Anshus9639&hide_border=true&theme=github-dark-blue" alt="Anshu's GitHub contribution streak" />
+</div>
 
-### 📊 Live Trading Dashboard
-**Full-Stack Web | Next.js, Lightweight-Charts**
-Built a low-latency financial dashboard integrating live market data with interactive charting solutions for seamless data visualization.
-
----
-
-## 📈 Analytics & GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anshus9639&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Anshu's Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anshus9639&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshus9639&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="60%" />
-</p>
-
----
-
-## ⚡ Recent Code Activity
 ---
 
 <div align="center">
-  <h3>Daily Tech Quote</h3>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
-</div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+*May your hard work find its way, your curiosity never run dry, and good things meet you wherever you go.*  
+**Wishing everyone peace, progress, and great things ahead.** ✨
+
+</div>
