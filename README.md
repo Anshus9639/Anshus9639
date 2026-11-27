@@ -1,98 +1,87 @@
-<div align="center">
-  <h1>Hey, I'm Anshu 👋</h1>
-  <p><strong>AI • LLMs & RAG • Software Development</strong></p>
-  <p>
-    <a href="https://anshu.buzz">Portfolio</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/anshu-saini-4089a0292">LinkedIn</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:ash911672@gmail.com">Email</a>
-  </p>
-</div>
+# Anshu Saini
 
----
+<code>AI ENGINEERING</code>&nbsp; <code>LLM SYSTEMS</code>&nbsp; <code>FULL-STACK</code>
 
-## About me
+<a href="https://anshu.buzz"><strong>anshu.buzz&nbsp;↗</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/anshu-saini-4089a0292">LinkedIn&nbsp;↗</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:ash911672@gmail.com">Email&nbsp;↗</a>
 
-I'm an **IT graduate specialising in AI & Robotics**, and I like building things that turn interesting ideas into useful software.
+<img src="./assets/hero.webp" width="100%" alt="A twisted ring of liquid chrome slowly flowing and turning on a black background, with small metallic droplets drifting around it">
 
-Most of my time goes into **LLM-powered apps, RAG pipelines, NLP, and full-stack development**. I enjoy getting into the details — how retrieval works, where an AI system can go wrong, how to make an API reliable, and what it takes to turn a prototype into something people can actually use.
+## <sup><code>01</code></sup>&nbsp; About
 
-I’ve also completed a **four-month Software Developer internship at Codolog**. These days, I’m especially interested in agentic workflows, LLM infrastructure, model evaluation, and practical AI products.
+IT graduate, specialised in AI & Robotics. I like looking under the hood: why a retriever picked that passage, where an agent goes off-script, how a transformer handles language. Then I take the interesting part and turn it into software that runs.
 
-**A few things I’m usually working with:** Python · TypeScript · FastAPI · React / Next.js · LLMs · RAG · Docker
+Along the way I spent four months as a Software Developer intern at **Codolog**.
 
-## A little weird, a little 3D
+<sub><code>IN ORBIT</code>&nbsp; Machine learning · LLM applications · RAG · Agentic AI · NLP & transformers · Full-stack · AI products</sub>
 
-<div align="center">
-  <img src="./assets/symbiote-rotation.gif" width="420" alt="A glossy, dark symbiote-inspired 3D structure rotating against a black background" />
-  <p><sub>Curiosity has a way of taking you to interesting places.</sub></p>
-</div>
+## <sup><code>02</code></sup>&nbsp; Selected work
 
-## GitHub activity
+### [TokenBurn&nbsp;↗](https://github.com/Anshus9639/TokenBurn)
 
-<div align="center">
-  <img src="https://ghchart.rshah.org/22c55e/Anshus9639" alt="Anshu's GitHub contribution chart" width="100%" />
-</div>
+<code>AI COST INTELLIGENCE</code>&nbsp; <code>IN DEVELOPMENT</code>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anshus9639&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="Anshu's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Anshus9639&theme=github-dark-blue&hide_border=true" alt="Anshu's GitHub streak" />
-</div>
+Tracks LLM usage and attributes spend, with budgets, cost optimisation, model routing and evaluations. Not production-ready yet.<br>
+<sub>Next.js · TypeScript · Drizzle · PostgreSQL</sub>
 
-## Things I've been building
+### [RAG Document Q&A Bot&nbsp;↗](https://github.com/Anshus9639/rag-doc-qa-bot)
 
-<details open>
-  <summary><strong>TokenBurn</strong> · LLM cost intelligence <sub>(work in progress)</sub></summary>
-  <br />
-  Exploring a cost-intelligence layer for LLM apps: usage tracking, spend attribution, budgets, model routing, and evaluation. Still actively developing it, so provider coverage and production-readiness are works in progress.
-  <br /><br />
-  <a href="https://github.com/Anshus9639/TokenBurn">View repository →</a>
-</details>
+<code>LOCAL-FIRST RETRIEVAL</code>
 
-<details>
-  <summary><strong>RAG Document Q&A</strong> · Local-first document assistant</summary>
-  <br />
-  A fully local document Q&A app. Drop in PDFs or text files, ask questions in plain English, and get answers grounded in retrieved passages with file, page, section, and excerpt citations. When the documents don't support an answer, it says so instead of guessing.
-  <br /><br />
-  <em>Python · Streamlit · Sentence Transformers · FAISS · Ollama</em>
-  <br />
-  <a href="https://github.com/Anshus9639/rag-doc-qa-bot">View repository →</a>
-</details>
+Ask questions across PDFs and text files; answers cite file, page, section and excerpt. Runs on your own machine, with checks designed to refuse rather than guess.<br>
+<sub>Python · Streamlit · Sentence Transformers · FAISS · Ollama</sub>
 
-<details>
-  <summary><strong>NexusTrade Pro</strong> · AI-assisted paper trading</summary>
-  <br />
-  A paper-trading platform exploring natural-language trade intents, AI-assisted order parsing, strict execution checks, live market data, and order management. It's a technical project — not a real-money trading service.
-  <br /><br />
-  <em>React · Node.js · Express · MongoDB · WebSockets · Gemini</em>
-  <br />
-  <a href="https://github.com/Anshus9639/TRADING-ALGO">View repository →</a>
-</details>
+### [NexusTrade Pro&nbsp;↗](https://github.com/Anshus9639/TRADING-ALGO)
 
-<details>
-  <summary><strong>JobFit AI</strong> · Resume and job matching</summary>
-  <br />
-  An analyzer that compares a resume with a job description, highlights matching and missing skills, checks common ATS signals, and explains where the match score comes from.
-  <br /><br />
-  <em>Python · FastAPI · NLP · Embeddings · Next.js</em>
-  <br />
-  <a href="https://github.com/Anshus9639/jobfit-ai">View repository →</a>
-</details>
+<code>AI-ASSISTED TRADING</code>&nbsp; <code>PAPER TRADING ONLY</code>
 
-## My toolbox
+Plain-English trade intents become validated proposals that you confirm before execution, alongside live market data over WebSockets. Simulated funds, no real money.<br>
+<sub>React · Node.js · Express · MongoDB · Socket.IO · Gemini</sub>
 
-| Area | Tools I use |
-|---|---|
-| **Languages** | Python, JavaScript, TypeScript, Java, SQL |
-| **AI & data** | LLMs, RAG, NLP, Hugging Face Transformers, Sentence Transformers, scikit-learn, Pandas |
-| **Backend** | FastAPI, Flask, Node.js, Express, REST APIs |
-| **Frontend** | React, Next.js, Tailwind CSS |
-| **Tools & platforms** | Git, GitHub Actions, Docker, Azure, Google Colab, Ollama |
+### [JobFit AI&nbsp;↗](https://github.com/Anshus9639/jobfit-ai)
 
----
+<code>RESUME × JOB DESCRIPTION</code>
 
-<div align="center">
-  <p><strong>Keep learning. Keep building. Be good to people.</strong></p>
-  <p>Wishing everyone good ideas, good energy, and good things ahead. ✨</p>
-</div>
+Compares a PDF resume with a role using semantic similarity, skill matching and ATS-style checks, then explains the score and shows what is missing.<br>
+<sub>Python · FastAPI · Text embeddings · Next.js · Supabase</sub>
+
+## <sup><code>03</code></sup>&nbsp; Home base
+
+<a href="https://anshu.buzz"><img src="./assets/home.svg" width="100%" alt="anshu.buzz, Anshu Saini's personal digital home. Open the website."></a>
+
+My own corner of the internet: the work, the background and the longer version. <a href="https://anshu.buzz">Step inside&nbsp;↗</a>
+
+## <sup><code>04</code></sup>&nbsp; Signal
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/activity-compact.svg">
+  <img src="./assets/activity.svg" width="100%" alt="Anshu's GitHub contribution panel: yearly contributions, active days, current and longest streaks, a contribution calendar and a weekly activity line">
+</picture>
+
+## <sup><code>05</code></sup>&nbsp; Toolbox
+
+<sub><code>LANGUAGES</code></sub><br>
+Python · Java · JavaScript · TypeScript · SQL · HTML · CSS
+
+<sub><code>AI / ML</code></sub><br>
+LLMs · RAG · NLP · Hugging Face Transformers · BERT · T5 · BART · Sentence Transformers · scikit-learn · Pandas
+
+<sub><code>BACKEND</code></sub><br>
+FastAPI · Flask · Node.js · Express · REST APIs
+
+<sub><code>FRONTEND</code></sub><br>
+React · Next.js · Tailwind CSS
+
+<sub><code>TOOLS & PLATFORMS</code></sub><br>
+Git · GitHub Actions · Docker · Azure · Google Colab · Ollama
+
+<br>
+
+<p align="center">· · ·</p>
+
+<p align="center">
+  If you made it this far,<br>
+  may your bugs be shallow, your people kind,<br>
+  and your next good thing close by.
+</p>
+
+<p align="center"><sub><code>— ANSHU</code></sub></p>

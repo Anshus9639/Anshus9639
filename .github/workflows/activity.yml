@@ -1,0 +1,43 @@
+name: Sync activity panel
+
+on:
+  schedule:
+    - cron: "23 2 * * *" # daily, 07:53 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/activity.yml"
+      - "scripts/activity.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity-panel
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Draw contribution panel
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/activity.py
+
+      - name: Commit if changed
+        run: |
+          git add assets/activity.svg assets/activity-compact.svg
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: sync activity panel"
+          git pull --rebase
+          git push
