@@ -196,6 +196,7 @@
 <rect x="391.5" y="253" width="12" height="12" rx="2.5" fill="#34343a"/>
 <rect x="391.5" y="268" width="12" height="12" rx="2.5" fill="#34343a"/>
 <rect x="391.5" y="283" width="12" height="12" rx="2.5" fill="#a2a2aa"/>
+<rect x="391.5" y="298" width="12" height="12" rx="2.5" fill="#151518"/>
 <text x="16.5" y="339" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">WEEKLY ACTIVITY</text>
 <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <path d="M22.5 399 L22.5 399.0 L37.5 399.0 L52.5 399.0 L67.5 399.0 L82.5 399.0 L97.5 399.0 L112.5 399.0 L127.5 399.0 L142.5 399.0 L157.5 399.0 L172.5 399.0 L187.5 399.0 L202.5 399.0 L217.5 399.0 L232.5 399.0 L247.5 397.5 L262.5 392.1 L277.5 399.0 L292.5 399.0 L307.5 399.0 L322.5 383.6 L337.5 398.2 L352.5 389.0 L367.5 392.8 L382.5 355.0 L397.5 389.0 L397.5 399Z" fill="url(#fade)"/>
@@ -203,5 +204,5 @@
 <path d="M16.5 399.5H403.5" stroke="#1e1e22"/>
 <circle cx="397.5" cy="389.0" r="2.8" fill="#f4f4f5"/>
 <text x="16.5" y="423" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">LAST 26 WEEKS SHOWN</text>
-<text x="403.5" y="423" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2" text-anchor="end">SYNCED 2026-11-27</text>
+<text x="403.5" y="423" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2" text-anchor="end">SYNCED 2026-11-28</text>
 </svg>
