@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="372" viewBox="0 0 840 372" role="img" aria-label="188 contributions in the last year, 33 active days, current streak 14 days, longest streak 14 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="372" viewBox="0 0 840 372" role="img" aria-label="188 contributions in the last year, 33 active days, current streak 0 days, longest streak 14 days">
 <rect x=".5" y=".5" width="839" height="371" rx="12" fill="#070708" stroke="#28282c"/>
 <text x="50.5" y="56" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" fill="#f4f4f5" font-weight="300" letter-spacing="-0.5">188</text>
 <text x="50.5" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">CONTRIBUTIONS / YEAR</text>
 <text x="244.5" y="56" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" fill="#f4f4f5" font-weight="300" letter-spacing="-0.5">33</text>
 <text x="244.5" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">ACTIVE DAYS</text>
-<text x="438.5" y="56" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" fill="#f4f4f5" font-weight="300" letter-spacing="-0.5">14</text>
+<text x="438.5" y="56" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" fill="#f4f4f5" font-weight="300" letter-spacing="-0.5">0</text>
 <text x="438.5" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">CURRENT STREAK</text>
 <text x="632.5" y="56" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" fill="#f4f4f5" font-weight="300" letter-spacing="-0.5">14</text>
 <text x="632.5" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">LONGEST / YEAR</text>
@@ -387,6 +387,7 @@
 <rect x="764.5" y="228" width="11" height="11" rx="2.5" fill="#f4f4f5"/>
 <rect x="778.5" y="144" width="11" height="11" rx="2.5" fill="#62626a"/>
 <rect x="778.5" y="158" width="11" height="11" rx="2.5" fill="#151518"/>
+<rect x="778.5" y="172" width="11" height="11" rx="2.5" fill="#151518"/>
 <text x="50.5" y="268" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">WEEKLY ACTIVITY</text>
 <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <path d="M56.0 328 L56.0 328.0 L70.0 328.0 L84.0 328.0 L98.0 328.0 L112.0 328.0 L126.0 327.2 L140.0 328.0 L154.0 328.0 L168.0 328.0 L182.0 328.0 L196.0 328.0 L210.0 328.0 L224.0 328.0 L238.0 328.0 L252.0 324.1 L266.0 328.0 L280.0 328.0 L294.0 328.0 L308.0 321.8 L322.0 325.7 L336.0 307.2 L350.0 320.3 L364.0 328.0 L378.0 328.0 L392.0 328.0 L406.0 328.0 L420.0 328.0 L434.0 328.0 L448.0 328.0 L462.0 328.0 L476.0 328.0 L490.0 328.0 L504.0 328.0 L518.0 328.0 L532.0 328.0 L546.0 328.0 L560.0 328.0 L574.0 328.0 L588.0 328.0 L602.0 328.0 L616.0 328.0 L630.0 326.5 L644.0 321.1 L658.0 328.0 L672.0 328.0 L686.0 328.0 L700.0 312.6 L714.0 327.2 L728.0 318.0 L742.0 321.8 L756.0 284.0 L770.0 311.8 L784.0 325.7 L784.0 328Z" fill="url(#fade)"/>
@@ -394,5 +395,5 @@
 <path d="M50.5 328.5H789.5" stroke="#1e1e22"/>
 <circle cx="784.0" cy="325.7" r="2.8" fill="#f4f4f5"/>
 <text x="50.5" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">LAST 12 MONTHS</text>
-<text x="789.5" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2" text-anchor="end">SYNCED 2026-11-30</text>
+<text x="789.5" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2" text-anchor="end">SYNCED 2026-12-01</text>
 </svg>
