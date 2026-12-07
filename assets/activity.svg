@@ -385,6 +385,7 @@
 <rect x="764.5" y="214" width="11" height="11" rx="2.5" fill="#62626a"/>
 <rect x="764.5" y="228" width="11" height="11" rx="2.5" fill="#151518"/>
 <rect x="778.5" y="144" width="11" height="11" rx="2.5" fill="#151518"/>
+<rect x="778.5" y="158" width="11" height="11" rx="2.5" fill="#151518"/>
 <text x="50.5" y="268" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">WEEKLY ACTIVITY</text>
 <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <path d="M56.0 328 L56.0 328.0 L70.0 328.0 L84.0 328.0 L98.0 328.0 L112.0 327.2 L126.0 328.0 L140.0 328.0 L154.0 328.0 L168.0 328.0 L182.0 328.0 L196.0 328.0 L210.0 328.0 L224.0 328.0 L238.0 324.1 L252.0 328.0 L266.0 328.0 L280.0 328.0 L294.0 321.8 L308.0 325.7 L322.0 307.2 L336.0 320.3 L350.0 328.0 L364.0 328.0 L378.0 328.0 L392.0 328.0 L406.0 328.0 L420.0 328.0 L434.0 328.0 L448.0 328.0 L462.0 328.0 L476.0 328.0 L490.0 328.0 L504.0 328.0 L518.0 328.0 L532.0 328.0 L546.0 328.0 L560.0 328.0 L574.0 328.0 L588.0 328.0 L602.0 328.0 L616.0 326.5 L630.0 321.1 L644.0 328.0 L658.0 328.0 L672.0 328.0 L686.0 312.6 L700.0 327.2 L714.0 318.0 L728.0 321.8 L742.0 284.0 L756.0 311.8 L770.0 319.5 L784.0 328.0 L784.0 328Z" fill="url(#fade)"/>
@@ -392,5 +393,5 @@
 <path d="M50.5 328.5H789.5" stroke="#1e1e22"/>
 <circle cx="784.0" cy="328.0" r="2.8" fill="#f4f4f5"/>
 <text x="50.5" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2">LAST 12 MONTHS</text>
-<text x="789.5" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2" text-anchor="end">SYNCED 2026-12-06</text>
+<text x="789.5" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#7c7c85" letter-spacing="1.2" text-anchor="end">SYNCED 2026-12-07</text>
 </svg>
